@@ -1,0 +1,27 @@
+# --- Secrets / env ---
+.env
+.env.local
+*.env
+application-local.yml
+application-secrets.yml
+
+# --- Java / Maven ---
+restaurante-api/target/
+*.class
+*.jar
+*.war
+
+# --- Node / Angular ---
+restaurante-app/node_modules/
+restaurante-app/dist/
+restaurante-app/.angular/
+
+# --- IDE ---
+.idea/
+*.iml
+.vscode/
+*.suo
+
+# --- OS ---
+.DS_Store
+Thumbs.db
